@@ -342,7 +342,6 @@ element={<BlouseDesigns />}
 </Routes>
 
 </BrowserRouter>
-
 );
 
 }
