@@ -340,7 +340,6 @@ element={<BlouseDesigns />}
   element={<Enquiry />} 
   />
 </Routes>
-
 </BrowserRouter>
 );
 
