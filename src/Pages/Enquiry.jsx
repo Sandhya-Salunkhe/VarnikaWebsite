@@ -133,6 +133,7 @@ function Enquiry() {
               {successMessage}
             </p>
           )}
+          
         </form>
       </div>
     </div>
