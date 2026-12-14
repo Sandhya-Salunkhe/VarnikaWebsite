@@ -132,8 +132,7 @@ function Enquiry() {
             <p className="success-message">
               {successMessage}
             </p>
-          )}
-          
+          )}          
         </form>
       </div>
     </div>
