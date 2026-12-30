@@ -249,7 +249,6 @@ Get In Touch
 </a>
 
 </div>
-
 </section>
 
 {/* Contact Section */}
